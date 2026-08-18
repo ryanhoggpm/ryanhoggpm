@@ -18,4 +18,4 @@ I treat the product I manage as something I should be able to operate, automate,
 
 ## Elsewhere
 
-Raleigh, NC
+[LinkedIn](https://www.linkedin.com/in/ryan-hogg-product-manager/) · Raleigh, NC
