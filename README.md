@@ -10,7 +10,7 @@ AI Product Manager. Ten years in network infrastructure product management, curr
 
 **Agent ecosystem contributions.** I contributed the `percepxion-oob` skill to [NetClaw](https://github.com/automateyournetwork/netclaw), John Capobianco's network automation agent, so it can manage out-of-band infrastructure alongside production networks.
 
-**A PM operating system.** My day job runs on a private Claude Code workspace: 50+ skills covering PRD drafting, multi-agent review panels, competitive intelligence, and sales analytics. A public, generalized version is in progress.
+**A PM operating system.** My day job runs on a private Claude Code workspace: 50+ skills covering PRD drafting, multi-agent review panels, competitive intelligence, and sales analytics. The generalized public version is [pm-agent-toolkit](https://github.com/ryanhoggpm/pm-agent-toolkit): 12 live skills for the technical-PM workflows generic packs don't cover, shipped with the hooks and rules layer that makes a skill workspace actually work.
 
 ## How I work
 
