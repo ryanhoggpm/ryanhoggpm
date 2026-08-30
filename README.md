@@ -1,6 +1,6 @@
 # Ryan Hogg
 
-AI Product Manager. Ten years in network infrastructure product management, currently Director of Product Strategy for the out-of-band management business at Lantronix. At some point I stopped writing requirements for tools I wished existed and started shipping them.
+AI Product Manager. Ten years in network infrastructure product management, currently Director of Product Strategy. At some point I stopped writing requirements for tools I wished existed and started shipping them.
 
 ## What I build
 
